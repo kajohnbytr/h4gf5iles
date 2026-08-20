@@ -1,0 +1,5 @@
+"We recovered an archive from a decommissioned workstation. It holds two files. One of them opens just fine read it. The other one makes every tool we own demand a password, and the admin swears no password was ever set on these exports.
+
+Maybe that file is only pretending to be locked.
+
+Flag format: H4G{flag}"

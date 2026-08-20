@@ -1,0 +1,3 @@
+"A Python-based credential vault was recovered from a compromised workstation. Although the application appears simple, the stored vault contents are not directly readable.Reverse the program's logic, determine how the protected data is transformed, recover the original credentials, and submit the correct flag.
+
+Flag Format: H4G{username:password}"

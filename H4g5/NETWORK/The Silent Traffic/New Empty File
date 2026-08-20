@@ -1,0 +1,3 @@
+A suspicious PCAP was captured from a compromised workstation. Most of the traffic appears normal, but investigators believe a hidden message was transmitted during the session.
+
+Flag format: H4G{flag}
